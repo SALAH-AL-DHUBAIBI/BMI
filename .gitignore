@@ -1,0 +1,23 @@
+# Ignore Flutter build files
+build/
+.dart_tool/
+.packages
+
+# Ignore platform folders (Android & iOS)
+android/
+ios/
+macos/
+windows/
+linux/
+
+# Ignore IDE settings
+.idea/
+.vscode/
+
+# Ignore generated files
+pubspec.lock
+generated_plugin_registrant.dart
+
+# Allow only these
+!lib/
+!pubspec.yaml
